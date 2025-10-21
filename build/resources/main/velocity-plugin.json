@@ -1,0 +1,9 @@
+{
+    "id": "velocityloadbalancing",
+    "name": "Velocity Load Balancing",
+    "version": "${version}",
+    "description": "Plugin de load balancing paramétrable pour Velocity",
+    "authors": ["Mathis_Bruel"],
+    "main": "fr.mathis_bruel.endorah.velocityLoadBalancing.Main",
+    "dependencies": []
+}
